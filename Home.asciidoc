@@ -1,0 +1,27 @@
+Welcome to the Sorting-coop.-Platform-links wiki!
+
+ENLACE 
+1. https://github.com/Ledgerback/Platform-Coop 
+TEMÁTICA: Generic , ¿tiene SW?= SI , ¿tiene ponencia, artículo?= SI, 
+RESUMEN: enlace del Cooperativismo de plataforma que te lleva a muchos más
+FECHA: 14/01/2023
+
+2. https://github.com/Ledgerback/Platform-Coop/commit/c7030f2281bafd868e3856144d6a8eeb8a0d6cc3
+TEMÁTICA: Accounting , ¿tiene SW?= NO , ¿tiene ponencia, artículo?= SI, 
+RESUMEN: No tiene SW directamente, pero te muestra 17 iniciativas sobre el tema, y 8 más con contabilidad de contribuciones.
+FECHA: 14/01/2023
+
+3.https://gupea.ub.gu.se/bitstream/handle/2077/53721/gupea_2077_53721_1.pdf;jsessionid=E60DFC31EF7E7AD8328FF07C4CE8B100?sequence=1 
+TEMÁTICA: Governance Models , ¿tiene SW?= NO , ¿tiene ponencia, artículo?= SI, 
+RESUMEN: Ponencia sobre Gobernanza de cooperativas de plataforma basada en la clasificación que hizo Scholz.
+FECHA: 14/01/2023
+
+4. https://github.com/Ledgerback/Laplace.github.io 
+TEMÁTICA: Education , ¿tiene SW?= SI , ¿tiene ponencia, artículo?= SI, 
+RESUMEN: Te dirige a unas slides que describen la gobernanza de la plataforma: https://docs.google.com/presentation/d/1AFoLhvdh4_SHMVjqVjPqs7FuNCLQAUIBCrvRqrOTjSA/edit#slide=id.ga3cd32f793_0_20 .
+FECHA: 14/01/2023
+
+5. https://github.com/Wanxiang-Blockchain-Hackathon-2020/N28-DAO-Hub 
+TEMÁTICA: Governance Models , ¿tiene SW?= SI , ¿tiene ponencia, artículo?= NO, 
+RESUMEN: Plataforma para gestión de Organizaciones autónomas descentralizadas (DAO).
+FECHA: 14/01/2023
