@@ -24,3 +24,10 @@ FECHA: 14/01/2023
 TEMÁTICA: Governance Models , ¿tiene SW?= SI , ¿tiene ponencia, artículo?= NO, 
 RESUMEN: Plataforma para gestión de Organizaciones autónomas descentralizadas (DAO).
 FECHA: 14/01/2023
+
+Open Source Decision Support Software 
+a) https://www.enspiral.com/ : is a New Zealand collective which works together to execute business initiatives of its community members. The collective members own a foundation, through which they manage a common budget and encourage collaborations. Han desarrollado la plataforma: https://www.loomio.com/ 
+
+b)https://www.decision-deck.org/project/ :The Decision Deck project collaboratively develops Open Source software tools to support the Multi-Criteria Decision Aiding (MCDA) process. 
+
+c)https://opensource.com/open-organization/resources/open-decision-framework 
