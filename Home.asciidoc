@@ -13,7 +13,7 @@ FECHA: 14/01/2023
 3. https://gupea.ub.gu.se/bitstream/handle/2077/53721/gupea_2077_53721_1.pdf;jsessionid=E60DFC31EF7E7AD8328FF07C4CE8B100?sequence=1 
 TEMÁTICA: Governance Models , ¿tiene SW?= NO , ¿tiene ponencia, artículo?= SI, 
 RESUMEN: Ponencia sobre Gobernanza de cooperativas de plataforma basada en la clasificación que hizo Scholz.
-FECHA: 14/01/2023
+date of this edition: 14/01/2023
 
 4. https://github.com/Ledgerback/Laplace.github.io 
 TEMÁTICA: Education , ¿tiene SW?= SI , ¿tiene ponencia, artículo?= SI, 
@@ -32,3 +32,4 @@ a) https://www.enspiral.com/ : is a New Zealand collective which works together 
 b)https://www.decision-deck.org/project/ :The Decision Deck project collaboratively develops Open Source software tools to support the Multi-Criteria Decision Aiding (MCDA) process. 
 
 c)https://opensource.com/open-organization/resources/open-decision-framework 
+date of this edition: 28/01/2023
